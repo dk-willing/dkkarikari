@@ -1,0 +1,30 @@
+[
+  {
+    "type": "chore",
+    "scope": "java",
+    "message": "learning Core Java",
+    "date": "Dec 2026",
+    "note": "Building small projects to get solid on OOP, collections and streams."
+  },
+  {
+    "type": "feat",
+    "scope": "amalitech",
+    "message": "backend & DevOps engineer",
+    "date": "2026",
+    "note": "National Service at AmaliTech - building APIs and keeping services deployed and running."
+  },
+  {
+    "type": "feat",
+    "scope": "amalitech",
+    "message": "frontend developer intern",
+    "date": "Nov - Dec 2025",
+    "note": "First professional role, shipping UI at AmaliTech."
+  },
+  {
+    "type": "init",
+    "scope": "",
+    "message": "hello, world",
+    "date": "",
+    "note": "Where it all started."
+  }
+]
